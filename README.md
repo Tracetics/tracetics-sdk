@@ -15,7 +15,7 @@ import { Tracetics } from 'tracetics-sdk';
 
 const tracetics = new Tracetics({
   tenantKey: 'YOUR_TENANT_KEY',
-  appKey: 'YOUR_APP_KEY',
+  trackedAppKey: 'YOUR_APP_KEY',
 });
 
 await tracetics.track('signup_completed', 'user-123');
@@ -40,11 +40,11 @@ await tracetics.track('purchase_completed', 'user-123', {
 
 ## API Reference
 
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `tenantKey` | `string` | Your Tracetics Tenant Key |
-| `appKey` | `string` | Your Tracked App Key |
-| `endpoint` | `string` | Custom endpoint (optional) |
+| Parameter       | Type | Description |
+|-----------------|------|-------------|
+| `tenantKey`     | `string` | Your Tracetics Tenant Key |
+| `trackedAppKey` | `string` | Your Tracked App Key |
+| `endpoint`      | `string` | Custom endpoint (optional) |
 
 ## Documentation
 
